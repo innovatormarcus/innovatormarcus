@@ -2,9 +2,7 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on Full-stack developer/Data Analyst
-- 🌱 I’m currently learning AI Agent develop
-- 🤔 I’m looking for help with becoming a Forward Deployed Engineer
+- 🌱 I’m currently learning Sim2Real, WAM
 - 📫 How to reach me: guangyuma085@gmail.com
 - ⚡ Hobby: Swimming, CS2, Hiking
 <picture>
