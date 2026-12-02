@@ -5,7 +5,7 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning Sim2Real, WAM
 - 📫 How to reach me: guangyuma085@gmail.com
 - ⚡ Hobby: Swimming, CS2, Hiking
-- ❤ fun fact: I'm not good at doing exam, but I'm good at how to make things happen and make real profit happen.
+- ❤ fun fact: Love to make things happen and make real profit happen in real world.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/innovatormarcus/innovatormarcus/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/innovatormarcus/innovatormarcus/output/github-snake.svg" />
